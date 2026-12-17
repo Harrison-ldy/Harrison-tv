@@ -270,6 +270,40 @@
       "type": 3,
       "api": "csp_yuezhici_tu",
       "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/vod/yuezhici_tu.js"
+    },
+    {
+      "name": "爱奇艺 | 采集",
+      "type": 1,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod"
+    },
+    {
+      "name": "光速资源(切)",
+      "type": 1,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+    },
+    {
+      "name": "橙果短剧",
+      "type": 3,
+      "api": "csp_chengguo",
+      "ext": "https://raw.githubusercontent.com/lailai0001/xptv-my4k/refs/heads/main/js/chengguo.js"
+    },
+    {
+      "name": "七猫短剧",
+      "type": 3,
+      "api": "csp_7mao",
+      "ext": "https://raw.githubusercontent.com/lailai0001/xptv-my4k/refs/heads/main/js/7mao.js"
+    },
+    {
+      "name": "聚合短剧",
+      "type": 3,
+      "api": "csp_juheduanju",
+      "ext": "https://raw.githubusercontent.com/lailai0001/xptv-my4k/refs/heads/main/js/juheduanju.js"
+    },
+    {
+      "name": "野果短剧",
+      "type": 3,
+      "api": "csp_yeguo",
+      "ext": "https://raw.githubusercontent.com/lailai0001/xptv-my4k/refs/heads/main/js/yeguo.js"
     }
   ]
 }
