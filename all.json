@@ -31,12 +31,6 @@
       "ext": "https://raw.githubusercontent.com/Yswag/xptv-extensions/main/js/jpyy.js"
     },
     {
-      "name": "[兔]爱电影🎬️",
-      "type": 3,
-      "api": "csp_ivdy_tu",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/vod/ivdy_tu.js"
-    },
-    {
       "name": "新浪|点播",
       "type": 1,
       "api": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/"
@@ -45,12 +39,6 @@
       "name": "牛牛|点播",
       "type": 1,
       "api": "https://api.niuniuzy.me/api.php/provide/vod/"
-    },
-    {
-      "name": "[兔]枫叶影院🎬️",
-      "type": 3,
-      "api": "csp_maihaolian_tu",
-      "ext": "https://ghp.xptvhelper.link/https://raw.githubusercontent.com/xiaobaitulele/xptv/refs/heads/main/vod/maihaolian_tu.js"
     },
     {
       "name": "360|点播",
